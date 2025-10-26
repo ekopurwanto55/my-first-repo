@@ -1,2 +1,2 @@
 # my-first-repo
-Ini adalah repositori percobaan pertama saya.
+ini adalah test repositori pertama saya. 
